@@ -123,6 +123,24 @@ a.engine-banner {
 
 /* Custom CSS Variables */
 /* === ROOT VARIABLES === */
+/* === NOTICE THAT THE PAGE IS NO LONGER UPDATED === */
+.archive-notice {
+  margin: 0 0 1.5rem;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid var(--synthwave-pink);
+  border-radius: 8px;
+  background: var(--dottore-panel);
+  color: var(--dottore-text);
+  font-size: 1.05rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.archive-notice a {
+  color: var(--dottore-primary);
+  font-weight: 600;
+}
+
 :root {
   --dottore-primary: #00e0e6;
   --dottore-secondary: #4dd5e3;

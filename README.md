@@ -24,6 +24,12 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
+<p class="archive-notice" role="note">
+  <strong>This page is no longer updated.</strong>
+  You can find Marinara Engine and everything new at
+  <a href="https://marinaraengine.net/" target="_blank" rel="noopener">marinaraengine.net</a>.
+</p>
+
 <div class="neon-title">
   <h1 class="neon-text">Marinara's LLM Hub</h1>
   <a href="https://discord.gg/KdAkTg94ME" target="_blank" rel="noopener" class="neon-discord-link">
