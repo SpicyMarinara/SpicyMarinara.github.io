@@ -24,6 +24,12 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
+<p class="archive-notice" role="note">
+  <strong>This page is no longer updated.</strong>
+  You can find Marinara Engine and everything new at
+  <a href="https://marinaraengine.net/" target="_blank" rel="noopener">marinaraengine.net</a>.
+</p>
+
 <div class="neon-title">
   <h1 class="neon-text">Marinara's LLM Hub</h1>
   <a href="https://discord.gg/KdAkTg94ME" target="_blank" rel="noopener" class="neon-discord-link">
@@ -647,7 +653,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     <div class="notification-box note">
       <div class="notification-title">Note</div>
-      <div class="notification-content">If a proxy is listed here, it means I personally tested it and its owner agreed to being mentioned on this page.</div>
+      <div class="notification-content">Every proxy here is my own pick: I tested it myself and asked its owner before naming it. I don't take listing requests or paid placements.</div>
     </div>
 
     <table>
